@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Hkm.Plugin.HttpActions</RootNamespace>
+    <AssemblyName>Hkm.Plugin.HttpActions</AssemblyName>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="AlfacodeTeam.ServicePlatform.Kernel" Version="[$(HkmVersion)]" />
+    <PackageReference Include="Hkm.Plugin.Http" Version="[$(HkmVersion)]" />
+    <PackageReference Include="Hkm.Plugin.HttpRouting" Version="[$(HkmVersion)]" />
+    <PackageReference Include="Hkm.Plugin.Json" Version="[$(HkmVersion)]" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="module.json" LogicalName="module.json" />
+  </ItemGroup>
+</Project>

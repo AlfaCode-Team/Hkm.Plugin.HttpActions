@@ -1,0 +1,13 @@
+{
+  "name": "httpactions",
+  "version": "1.0.0",
+  "solves": "http.actions",
+  "type": "module",
+
+  "description": "Dispatches an HTTP request to a kernel action and renders the ActionResult.",
+
+  "requires": ["http.protocol","http.routing","json.codec"],
+  "exposes": [],
+
+  "config": []
+}
